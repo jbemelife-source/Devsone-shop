@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mini Gadget Store</title>
+    <link rel="stylesheet" href="style.css" />
+    <meta name="description" content="Mini online gadget store — demo" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="logo">Devzone - Gadgetory</div>
+
+        <div class="search-wrap">
+            <input id="search" type="search" placeholder="Search gadgets, e.g. wireless earbuds" />
+            <button id="clear-search" title="Clear">✕</button>
+        </div>
+
+        <div class="controls">
+            <select id="sort">
+                <option value="featured">Featured</option>
+                <option value="new">Newest</option>
+                <option value="price-asc">Price: Low → High</option>
+                <option value="price-desc">Price: High → Low</option>
+                <option value="rating">Top Rated</option>
+            </select>
+
+            <button id="filters-btn" class="btn ghost">Filters</button>
+
+            <button id="cart-btn" class="cart-btn" aria-label="Cart">
+                <svg class="icon" viewBox="0 0 24 24">
+                    <path
+                        d="M7 4h-2l-1 2h2l3.6 7.59-1.35 2.45C8.89 16.37 9.5 17.5 10.5 17.5h7v-2h-6.42c-.14 0-.25-.11-.25-.25l.03-.12L16.1 9H7.42l-.94-2z" />
+                </svg>
+                <span id="cart-count" class="cart-count">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="main">
+        <aside class="sidebar" id="sidebar">
+            <h3>Filters</h3>
+            <div class="filter-group">
+                <label><input type="checkbox" name="free_shipping" id="filter-free-shipping"> Free shipping</label>
+                <label><input type="checkbox" name="discount" id="filter-discount"> Has discount</label>
+            </div>
+            <div class="filter-group">
+                <h4>Price</h4>
+                <input id="price-min" type="number" placeholder="Min" min="0" />
+                <input id="price-max" type="number" placeholder="Max" min="0" />
+            </div>
+            <div class="filter-actions">
+                <button id="apply-filters" class="btn primary">Apply</button>
+                <button id="clear-filters" class="btn ghost">Clear</button>
+            </div>
+        </aside>
+
+        <section class="content">
+            <div id="banner" class="banner">
+                <div class="banner-inner">
+                    <h2>Daily gadget drops</h2>
+                    <p>Hand-picked gadgets with top discounts — limited time</p>
+                    <button id="shop-now" class="btn primary">Shop now</button>
+                </div>
+            </div>
+
+            <div id="product-grid" class="product-grid" aria-live="polite">
+                <!-- Product cards injected by JS -->
+            </div>
+
+            <div id="loading" class="loading">Loading products…</div>
+        </section>
+    </main>
+
+    <!-- Cart drawer -->
+    <aside id="cart-drawer" class="cart-drawer" aria-hidden="true">
+        <div class="cart-header">
+            <h3>Your cart</h3>
+            <button id="close-cart" class="btn ghost">Close</button>
+        </div>
+        <div id="cart-items" class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total">Total: <span id="cart-total">$0.00</span></div>
+            <button id="checkout" class="btn primary">Checkout</button>
+        </div>
+    </aside>
+
+    <!-- Product quick view modal -->
+    <div id="quickview" class="modal" aria-hidden="true">
+        <div class="modal-content">
+            <button id="close-quickview" class="modal-close" aria-label="Close">✕</button>
+            <div id="quickview-body"></div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <small>© 2025 Devzone - Gadgetory • store</small>
+    </footer>
+
+    <script type="module" src="app.js"></script>
+</body>
+
+</html>

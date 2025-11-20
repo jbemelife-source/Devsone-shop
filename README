@@ -1,0 +1,44 @@
+# Mini Gadget Store (Demo)
+
+This is a small, static single-page gadget store demo designed to showcase products in a Temu-like grid with good styling and UX.
+
+Features
+- Responsive product grid with cards (image, title, rating, price, discount badge)
+- Search, sort, and basic filters (free shipping, discount, price range)
+- Lazy-loaded images for performance
+- Quick view modal and add-to-cart functionality (stored in localStorage)
+- Favorites (stored in localStorage)
+- Simple cart drawer with totals
+
+How to run
+- Option A — Open directly
+  - Just open `index.html` in your browser. Some browsers restrict fetch of local JSON files when opened via file://, so this may fail to load `products.json` in that case.
+
+- Option B — Run a simple local static server (recommended)
+  - Python 3:
+    - python -m http.server 8000
+    - Then open http://localhost:8000
+  - Node (http-server):
+    - npm install -g http-server
+    - http-server -c-1
+    - Then open the printed URL (e.g. http://127.0.0.1:8080)
+
+Where to edit
+- `products.json` — add/edit products (images, price, discount, tags)
+- `styles.css` — adapt look & feel, change variables for colors
+- `app.js` — client-side logic (search, filters, cart)
+
+Ideas for next improvements
+- Add pagination or infinite scroll loading from a backend API
+- Add user sign-in, order checkout flow and backend integration
+- Add product detail pages, reviews, and image gallery
+- Replace placeholder images with real photos or optimized CDN assets
+- Add analytics for product impressions and conversions
+
+If you want, I can:
+- Convert this into a React/Next.js app with server-side rendering
+- Add an Express API and example database seed
+- Integrate Stripe (or other) for checkout
+- Implement pagination / infinite scroll and "Temu-style" personalized ranking
+
+Tell me which direction you prefer and I’ll scaffold the next step.

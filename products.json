@@ -1,0 +1,365 @@
+[
+    {
+        "id": "p1",
+        "title": "Wireless Noise-Canceling Earbuds",
+        "description": "Compact earbuds with active noise cancellation, up to 30h playtime and wireless charging case.",
+        "price": 39.99,
+        "original_price": 79.99,
+        "discount": 50,
+        "rating": 4.6,
+        "reviews": 1245,
+        "free_shipping": true,
+        "tags": [
+            "audio",
+            "earbuds",
+            "wireless"
+        ],
+        "image": "Assets/Airpod.jfif",
+        "popularity": 96,
+        "added_at": 1700000000
+    },
+    {
+        "id": "p2",
+        "title": "Mini Bluetooth Speaker",
+        "description": "Water-resistant portable speaker with punchy bass and 12-hour battery life.",
+        "price": 29.5,
+        "original_price": 49.99,
+        "discount": 41,
+        "rating": 4.4,
+        "reviews": 874,
+        "free_shipping": true,
+        "tags": [
+            "audio",
+            "speaker",
+            "portable"
+        ],
+        "image": "Assets/Mini bluetoothspeaker.jpg",
+        "popularity": 88,
+        "added_at": 1700500000
+    },
+    {
+        "id": "p3",
+        "title": "Smart Fitness Band",
+        "description": "Heart-rate monitor, sleep tracking, and message notifications. Lightweight and swim-proof.",
+        "price": 25000.0,
+        "original_price": 30000.99,
+        "discount": 37,
+        "rating": 4.2,
+        "reviews": 430,
+        "free_shipping": false,
+        "tags": [
+            "fitness",
+            "wearable"
+        ],
+        "image": "Assets/Fitnessband.jpg",
+        "popularity": 75,
+        "added_at": 1701000000
+    },
+    {
+        "id": "p4",
+        "title": "USB-C Multiport Hub",
+        "description": "7-in-1 compact hub with HDMI, USB-A, Ethernet, and PD passthrough.",
+        "price": 34.99,
+        "original_price": 59.99,
+        "discount": 41,
+        "rating": 4.5,
+        "reviews": 210,
+        "free_shipping": true,
+        "tags": [
+            "accessory",
+            "usb",
+            "hub"
+        ],
+        "image": "Assets/Multiport hub.jpg",
+        "popularity": 82,
+        "added_at": 1699000000
+    },
+    {
+        "id": "p5",
+        "title": "Foldable Phone Stand",
+        "description": "Ultra-portable aluminum stand for phones and tablets. Adjustable angles.",
+        "price": 4000.99,
+        "original_price": null,
+        "discount": 0,
+        "rating": 4.3,
+        "reviews": 128,
+        "free_shipping": false,
+        "tags": [
+            "accessory",
+            "stand"
+        ],
+        "image": "Assets/Phone stand.jpg",
+        "popularity": 64,
+        "added_at": 1699500000
+    },
+    {
+        "id": "p6",
+        "title": "Mini Portable Power Bank 5000mAh",
+        "description": "High-capacity mini power bank with fast charge support.",
+        "price": 30000.40,
+        "original_price": 42000.99,
+        "discount": 30,
+        "rating": 4.7,
+        "reviews": 540,
+        "free_shipping": true,
+        "tags": [
+            "power",
+            "battery"
+        ],
+        "image": "Assets/Mini power bank.jpg",
+        "popularity": 90,
+        "added_at": 1701200000
+    },
+    {
+        "id": "p7",
+        "title": "Smart Wi‑Fi Plug (2-pack)",
+        "description": "Control appliances remotely with schedules and voice assistant support.",
+        "price": 41000.459,
+        "original_price": 49000.509,
+        "discount": 49,
+        "rating": 4.1,
+        "reviews": 320,
+        "free_shipping": false,
+        "tags": [
+            "smart-home",
+            "plug"
+        ],
+        "image": "Assets/Wifi plug.jpg",
+        "popularity": 60,
+        "added_at": 1701300000
+    },
+    {
+        "id": "p8",
+        "title": "4K Action Camera",
+        "description": "Rugged camera with 4K/30fps, multiple mounts, and image stabilization.",
+        "price": 69000.99,
+        "original_price": 119000.99,
+        "discount": 42,
+        "rating": 4.0,
+        "reviews": 410,
+        "free_shipping": true,
+        "tags": [
+            "camera",
+            "action"
+        ],
+        "image": "Assets/Action camera.jpg",
+        "popularity": 78,
+        "added_at": 1698000000
+    },
+    {
+        "id": "p9",
+        "title": "Wireless Charging Pad",
+        "description": "Fast Qi wireless charger with non-slip finish and LED indicator.",
+        "price": 16.5,
+        "original_price": 29.99,
+        "discount": 44,
+        "rating": 4.2,
+        "reviews": 215,
+        "free_shipping": false,
+        "tags": [
+            "charger",
+            "wireless"
+        ],
+        "image": "https://images.unsplash.com/photo-1585386959984-a415522e3d2e?q=80&w=1200&auto=format&fit=crop&crop=entropy",
+        "popularity": 70,
+        "added_at": 1701400000
+    },
+    {
+        "id": "p10",
+        "title": "Gaming Mouse (RGB)",
+        "description": "Ergonomic gaming mouse with adjustable DPI and RGB lighting.",
+        "price": 22.0,
+        "original_price": 39.99,
+        "discount": 45,
+        "rating": 4.5,
+        "reviews": 660,
+        "free_shipping": true,
+        "tags": [
+            "gaming",
+            "mouse"
+        ],
+        "image": "https://images.unsplash.com/photo-1579547621706-1a9c79d5d0c0?q=80&w=1200&auto=format&fit=crop&crop=entropy",
+        "popularity": 85,
+        "added_at": 1701100000
+    },
+    {
+        "id": "p11",
+        "title": "Compact Drone with HD Camera",
+        "description": "Folding drone for beginners with stabilized HD camera and altitude hold.",
+        "price": 89.99,
+        "original_price": 149.99,
+        "discount": 40,
+        "rating": 4.1,
+        "reviews": 340,
+        "free_shipping": true,
+        "tags": [
+            "drone",
+            "camera"
+        ],
+        "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=1200&auto=format&fit=crop&crop=entropy",
+        "popularity": 77,
+        "added_at": 1700900000
+    },
+    {
+        "id": "p12",
+        "title": "Smart LED Light Strip",
+        "description": "Colorful LED strip with remote control and app integration.",
+        "price": 14.99,
+        "original_price": 24.99,
+        "discount": 40,
+        "rating": 4.4,
+        "reviews": 410,
+        "free_shipping": false,
+        "tags": [
+            "lighting",
+            "smart-home"
+        ],
+        "image": "https://images.unsplash.com/photo-1519741492906-2cecf19b1db9?q=80&w=1200&auto=format&fit=crop&crop=entropy",
+        "popularity": 69,
+        "added_at": 1700600000
+    },
+    {
+        "id": "p13",
+        "title": "HD Webcam with Microphone",
+        "description": "1080p webcam with built-in mic and auto light correction.",
+        "price": 34.25,
+        "original_price": 49.99,
+        "discount": 32,
+        "rating": 4.3,
+        "reviews": 290,
+        "free_shipping": true,
+        "tags": [
+            "camera",
+            "webcam"
+        ],
+        "image": "https://images.unsplash.com/photo-1593642532400-2682810df593?q=80&w=1200&auto=format&fit=crop&crop=entropy",
+        "popularity": 73,
+        "added_at": 1700700000
+    },
+    {
+        "id": "p14",
+        "title": "Bluetooth Keyboard (Foldable)",
+        "description": "Ultra-slim folding keyboard for quick typing on the go.",
+        "price": 27.0,
+        "original_price": 49.99,
+        "discount": 46,
+        "rating": 4.0,
+        "reviews": 150,
+        "free_shipping": false,
+        "tags": [
+            "keyboard",
+            "accessory"
+        ],
+        "image": "https://images.unsplash.com/photo-1496180727794-817822f65950?q=80&w=1200&auto=format&fit=crop&crop=entropy",
+        "popularity": 58,
+        "added_at": 1699900000
+    },
+    {
+        "id": "p15",
+        "title": "Smart Thermometer (Infrared)",
+        "description": "Non-contact infrared thermometer with fast readings.",
+        "price": 19.99,
+        "original_price": null,
+        "discount": 0,
+        "rating": 4.2,
+        "reviews": 88,
+        "free_shipping": true,
+        "tags": [
+            "health",
+            "thermometer"
+        ],
+        "image": "https://images.unsplash.com/photo-1591091215362-4e5d2bb7b963?q=80&w=1200&auto=format&fit=crop&crop=entropy",
+        "popularity": 50,
+        "added_at": 1700200000
+    },
+    {
+        "id": "p16",
+        "title": "Magnetic Car Phone Mount",
+        "description": "Strong magnetic mount for dashboard or air vent. 360° rotation.",
+        "price": 9.49,
+        "original_price": 15.99,
+        "discount": 41,
+        "rating": 4.3,
+        "reviews": 202,
+        "free_shipping": false,
+        "tags": [
+            "car",
+            "mount"
+        ],
+        "image": "https://images.unsplash.com/photo-1517302508550-3b88b6b8f08a?q=80&w=1200&auto=format&fit=crop&crop=entropy",
+        "popularity": 65,
+        "added_at": 1699300000
+    },
+    {
+        "id": "p17",
+        "title": "Noise-Reducing Over-Ear Headphones",
+        "description": "Comfortable over-ear headphones with long battery life and strong ANC.",
+        "price": 59.0,
+        "original_price": 99.99,
+        "discount": 41,
+        "rating": 4.5,
+        "reviews": 980,
+        "free_shipping": true,
+        "tags": [
+            "audio",
+            "headphones"
+        ],
+        "image": "https://images.unsplash.com/photo-1518442313360-ff5b9b7b0e6b?q=80&w=1200&auto=format&fit=crop&crop=entropy",
+        "popularity": 92,
+        "added_at": 1698800000
+    },
+    {
+        "id": "p18",
+        "title": "Mini Projector 1080p",
+        "description": "Pocket-sized projector for movies and presentations with HDMI input.",
+        "price": 129.99,
+        "original_price": 199.99,
+        "discount": 35,
+        "rating": 4.1,
+        "reviews": 210,
+        "free_shipping": true,
+        "tags": [
+            "projector",
+            "home"
+        ],
+        "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1200&auto=format&fit=crop&crop=entropy",
+        "popularity": 76,
+        "added_at": 1700100000
+    },
+    {
+        "id": "p19",
+        "title": "Cable Organizer Set",
+        "description": "Keep cables tidy with reusable cable ties and silicone holders.",
+        "price": 7.99,
+        "original_price": null,
+        "discount": 0,
+        "rating": 4.6,
+        "reviews": 162,
+        "free_shipping": false,
+        "tags": [
+            "organizer",
+            "cables"
+        ],
+        "image": "https://images.unsplash.com/photo-1585386959984-a415522e3d2e?q=80&w=1200&auto=format&fit=crop&crop=entropy",
+        "popularity": 45,
+        "added_at": 1700300000
+    },
+    {
+        "id": "p20",
+        "title": "Smart Door Sensor (2-pack)",
+        "description": "Works with smart hubs to alert on open/close events and low battery.",
+        "price": 24.99,
+        "original_price": 39.99,
+        "discount": 37,
+        "rating": 4.0,
+        "reviews": 118,
+        "free_shipping": true,
+        "tags": [
+            "security",
+            "smart-home"
+        ],
+        "image": "https://images.unsplash.com/photo-1616161615461-7f0b7b8c8a60?q=80&w=1200&auto=format&fit=crop&crop=entropy",
+        "popularity": 67,
+        "added_at": 1699700000
+    }
+]
